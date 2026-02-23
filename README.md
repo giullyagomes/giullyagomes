@@ -42,7 +42,7 @@
 -------
 
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=giullyagomes&theme=dracula&show_icons=true&hide_border=true&count_private=true" alt="giullyagomes Stats" width="48%" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=giullyagomes&theme=dracula&hide_border=true" alt="giullyagomes Streak" width="51%" />
 </p>
